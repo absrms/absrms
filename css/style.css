@@ -1,0 +1,15 @@
+:root{
+    color-scheme: light;
+    background-color: #ffffff;
+    colortx: #000000;
+    accent-color: #007bff;
+    font-title: sans-serif;
+    font-body: monospace;
+}
+
+html.dark-theme {
+    color-scheme:dark;
+    background-color: #121212;
+    colortx; 
+}
+
