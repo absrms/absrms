@@ -1,15 +1,24 @@
-:root{
-    color-scheme: light;
-    background-color: #ffffff;
-    colortx: #000000;
-    accent-color: #007bff;
-    font-title: sans-serif;
-    font-body: monospace;
+
+:root {
+    --accent-color: #F79338;
+    --bg-color: #B1C13B;
+    --text-color: #FF65A5;
+    --font-title: "Rubik 80s Fade", system-ui;
+    --font-body: 'Bitcount Grid Double', system-ui;
+    
 }
 
-html.dark-theme {
-    color-scheme:dark;
-    background-color: #121212;
-    colortx; 
+body {
+    background-color:var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-body);
+    font-size: 1rem; 
 }
 
+h1, h2, h3 {
+    font-family: var(--font-title);
+}
+
+header {
+    font-size: 
+}
